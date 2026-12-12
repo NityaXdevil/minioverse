@@ -1,6 +1,6 @@
 This is the minioverse, the website that describes the beauty of the three minions.
 
-AI Usage
+AI Usage:
 
 No Ai is used
 
